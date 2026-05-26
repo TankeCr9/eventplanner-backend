@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventPlanner - Gestiona tu evento</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+      background: #fdf8f0;
+      color: #3d2e1a;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    header {
+      background: white;
+      padding: 20px 40px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(180, 140, 80, 0.12);
+    }
+    
+    h1 {
+      color: #c9a84c;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    
+    .buttons {
+      display: flex;
+      gap: 10px;
+    }
+    
+    button {
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary {
+      background: #c9a84c;
+      color: white;
+    }
+    
+    .btn-primary:hover {
+      background: #a07830;
+    }
+    
+    .btn-secondary {
+      background: white;
+      border: 1.5px solid #e8dcc8;
+      color: #7a6248;
+    }
+    
+    .btn-secondary:hover {
+      border-color: #c9a84c;
+      color: #c9a84c;
+    }
+    
+    .hero {
+      text-align: center;
+      padding: 80px 40px;
+    }
+    
+    .hero h2 {
+      font-size: 56px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #3d2e1a;
+    }
+    
+    .hero p {
+      font-size: 18px;
+      color: #7a6248;
+      max-width: 600px;
+      margin: 0 auto 40px;
+      line-height: 1.6;
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin: 60px 0;
+    }
+    
+    .feature {
+      background: white;
+      border: 1.5px solid #e8dcc8;
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(180, 140, 80, 0.12);
+    }
+    
+    .feature-emoji {
+      font-size: 40px;
+      margin-bottom: 12px;
+    }
+    
+    .feature h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #a07830;
+    }
+    
+    .feature p {
+      font-size: 14px;
+      color: #b0998a;
+    }
+    
+    .status-box {
+      text-align: center;
+      margin-top: 40px;
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+      border: 1.5px solid #e8dcc8;
+      box-shadow: 0 2px 8px rgba(180, 140, 80, 0.12);
+    }
+    
+    .status-ok {
+      color: #7aad8a;
+      font-weight: 700;
+    }
+    
+    .status-error {
+      color: #c4707a;
+      font-weight: 700;
+    }
+    
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 20px;
+      }
+      
+      .hero h2 {
+        font-size: 36px;
+      }
+      
+      .hero {
+        padding: 40px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>✦ EventPlanner</h1>
+      <div class="buttons">
+        <button class="btn-secondary">Ingresar</button>
+        <button class="btn-primary">Registrarse</button>
+      </div>
+    </header>
+    
+    <!-- Hero -->
+    <div class="hero">
+      <h2>✦ EventPlanner</h2>
+      <p>Gestiona tu evento de forma fácil. Invitados, mesas, tareas, proveedores. Todo en un lugar.</p>
+      <div class="buttons" style="justify-content: center;">
+        <button class="btn-primary">Ingresar</button>
+        <button class="btn-secondary">Crear cuenta</button>
+      </div>
+    </div>
+    
+    <!-- Features -->
+    <div class="features">
+      <div class="feature">
+        <div class="feature-emoji">👥</div>
+        <h3>Gestiona invitados</h3>
+        <p>Agrega, edita y organiza tu lista de invitados fácilmente</p>
+      </div>
+      
+      <div class="feature">
+        <div class="feature-emoji">🗺️</div>
+        <h3>Plano de mesas</h3>
+        <p>Arrastra mesas y asigna invitados interactivamente</p>
+      </div>
+      
+      <div class="feature">
+        <div class="feature-emoji">✅</div>
+        <h3>Lista de tareas</h3>
+        <p>No olvides nada importante para tu evento</p>
+      </div>
+      
+      <div class="feature">
+        <div class="feature-emoji">🌸</div>
+        <h3>Proveedores</h3>
+        <p>Conecta con flores, catering, fotografía y más</p>
+      </div>
+      
+      <div class="feature">
+        <div class="feature-emoji">📊</div>
+        <h3>Dashboard</h3>
+        <p>Controla todo desde un único lugar</p>
+      </div>
+      
+      <div class="feature">
+        <div class="feature-emoji">📱</div>
+        <h3>Responsive</h3>
+        <p>Funciona perfectamente en móvil y desktop</p>
+      </div>
+    </div>
+    
+    <!-- Status -->
+    <div class="status-box">
+      <p>API Status: <span id="status-text" class="status-ok">Verificando...</span></p>
+      <p style="font-size: 12px; color: #b0998a; margin-top: 8px;">
+        Versión: 1.0.0 | API: /api
+      </p>
+    </div>
+  </div>
+  
+  <script>
+    // Check API health
+    fetch('/api/health')
+      .then(response => response.json())
+      .then(data => {
+        const statusEl = document.getElementById('status-text');
+        statusEl.textContent = '✅ API Funcionando';
+        statusEl.className = 'status-ok';
+      })
+      .catch(error => {
+        const statusEl = document.getElementById('status-text');
+        statusEl.textContent = '❌ Error conectando API';
+        statusEl.className = 'status-error';
+      });
+  </script>
+</body>
+</html>
